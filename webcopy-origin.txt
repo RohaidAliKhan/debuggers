@@ -1,0 +1,1176 @@
+Uri: https://code.jquery.com/jquery-3.7.0.min.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\jquery-3.7.0.min.js
+Content Type: application/javascript
+
+Uri: https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\css2
+Content Type: text/css
+
+Uri: https://fonts.googleapis.com/css?family=Poppins:100,100i,200,200i,300,300i,400,400i,500,500i,600,600i,700,700i,800,800i,900,900i&display=swap
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\css
+Content Type: text/css
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiAyp8kv8JHgFVrJJLmE0tCMPc.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiAyp8kv8JHgFVrJJLmE0tCMPc.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLBT5V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLCz7V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLDD4V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLDz8V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLEj6V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLFj_V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9V1s.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLGT9V1s.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm111VF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLm111VF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm21lVF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLm21lVF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLm81xVF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLm81xVF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmg1hVF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLmg1hVF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmr19VF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLmr19VF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmv1pVF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLmv1pVF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiDyp8kv8JHgFVrJJLmy15VF9eL.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiDyp8kv8JHgFVrJJLmy15VF9eL.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrFJA.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiEyp8kv8JHgFVrFJA.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfedw.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiEyp8kv8JHgFVrJJfedw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrJJLucHtF.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiGyp8kv8JHgFVrJJLucHtF.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTedw.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiGyp8kv8JHgFVrLPTedw.ttf
+Content Type: font/ttf
+
+Uri: https://fonts.gstatic.com/s/poppins/v24/pxiGyp8kv8JHgFVrLPTucHtF.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s\poppins\v24\pxiGyp8kv8JHgFVrLPTucHtF.ttf
+Content Type: font/ttf
+
+Uri: https://s3-us-west-2.amazonaws.com/s.cdpn.io/1462889/pat.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\s.cdpn.io\1462889\pat.svg
+Content Type: image/svg+xml
+
+Uri: https://static.zdassets.com/ekr/snippet.js?key=3570eb11-4ca5-4435-a28a-b2cf99c87efc
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\ekr\snippet.js
+Content Type: application/javascript
+
+Uri: https://testv13.demowebsitelinks.com/ada_plugin/
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\ada_plugin\index.htm
+Content Type: application/x-javascript
+
+Uri: https://thewebnovas.com/
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\index.htm
+Content Type: text/html
+
+Uri: https://thewebnovas.com/about-us
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\about-us.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/assets/css/all.min.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\css\all.min.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/css/custom.min.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\css\custom.min.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/css/ledge/sweetalert.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\css\ledge\sweetalert.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/css/responsive.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\css\responsive.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/fa-brands-400.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/fa-duotone-900.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-duotone-900.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/fa-light-300.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-light-300.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/fa-regular-400.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/fa-solid-900.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\fa-solid-900.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/neo_latina/neo-latina.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\neo_latina\neo-latina.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light.ttf
+Content Type: font/ttf
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light.woff
+Content Type: font/woff
+
+Uri: https://thewebnovas.com/assets/fonts/red_thinker/RedThinker-Light.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\fonts\red_thinker\RedThinker-Light.woff2
+Content Type: font/woff2
+
+Uri: https://thewebnovas.com/assets/images/01.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\01.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/02.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\02.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/04.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\04.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/background.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\background.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/copywriting.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\copywriting.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/digital-marketing.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\digital-marketing.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/ecommerce.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\ecommerce.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/logo-design.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\logo-design.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/marketing.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\marketing.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/mobile-app.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\mobile-app.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/seo.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\seo.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/video-animation.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\video-animation.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/banner-icons/website.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\banner-icons\website.svg
+Content Type: image/svg+xml
+
+Uri: https://thewebnovas.com/assets/images/blurhover.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\blurhover.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/c-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\c-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/car-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\car-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/car-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\car-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/car-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\car-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clients/8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clients\8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/clutch.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\clutch.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/d-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\d-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/d-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\d-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/d-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\d-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/d-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\d-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/d-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\d-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/discovery-stage-bg.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\discovery-stage-bg.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/favicon.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\favicon.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/g-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\g-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/g-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\g-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/g-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\g-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/g-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\g-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/g-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\g-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/graph.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\graph.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/i-8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\i-8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/inner-banner.jpg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\inner-banner.jpg
+Content Type: image/jpeg
+
+Uri: https://thewebnovas.com/assets/images/innerbg.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\innerbg.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/innernew.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\innernew.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/james-kim.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\james-kim.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/last-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\last-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lk-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lk-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lk-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lk-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lm-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lm-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lm-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lm-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lm-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lm-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/ddebuggers-logo.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\logo.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/logoicon.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\logoicon.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lottie/01.json
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lottie\01.json
+Content Type: application/json
+
+Uri: https://thewebnovas.com/assets/images/lottie/02.json
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lottie\02.json
+Content Type: application/json
+
+Uri: https://thewebnovas.com/assets/images/lottie/03.json
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lottie\03.json
+Content Type: application/json
+
+Uri: https://thewebnovas.com/assets/images/lottie/04.json
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lottie\04.json
+Content Type: application/json
+
+Uri: https://thewebnovas.com/assets/images/lottie/05.json
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lottie\05.json
+Content Type: application/json
+
+Uri: https://thewebnovas.com/assets/images/lp-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lp-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lp-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lp-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lp-6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/lp-7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\lp-7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/maria-sanchez.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\maria-sanchez.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/mn-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\mn-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/mn-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\mn-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/mn-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\mn-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/mn-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\mn-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/new-8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\new-8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/noise.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\noise.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/noisebg.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\noisebg.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/okayemoji.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\okayemoji.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/op-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\op-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/op-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\op-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/op-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\op-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/partner1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\partner1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/partner2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\partner2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/partner3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\partner3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/partner5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\partner5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/partner6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\partner6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/logo-design/8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\logo-design\8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/mobile-app/8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\mobile-app\8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/10.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\10.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/11.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\11.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/12.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\12.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/13.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\13.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/14.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\14.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/15.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\15.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/16.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\16.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/video-animation/9.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\video-animation\9.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/6.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\6.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/7.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\7.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/portfolio/web-design/8.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\portfolio\web-design\8.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/r-1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\r-1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/r-2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\r-2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/r-3.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\r-3.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/r-4.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\r-4.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/r-5.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\r-5.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/reviews.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\reviews.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/rush.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\rush.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/sarah-johnson.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\sarah-johnson.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/SEM-rush-badge.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\SEM-rush-badge.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/showcase1.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\showcase1.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/showcase2.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\showcase2.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/amazon-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\amazon-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/amazon.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\amazon.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/and-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\and-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/android.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\android.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/ang-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\ang-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/angular.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\angular.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/go-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\go-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/godaddy.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\godaddy.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/goo-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\goo-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/google.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\google.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/mag-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\mag-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/magento.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\magento.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/palt-img1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\palt-img1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/palt-img2.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\palt-img2.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/react.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\react.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/react.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\react.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/shop-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\shop-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/shopify.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\shopify.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/woo-1.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\woo-1.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/technology/woocommerce.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\woocommerce.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/wordpress.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\wordpress.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/technology/wp.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\technology\wp.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/trust-pilot.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\trust-pilot.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/images/trust.png
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\trust.png
+Content Type: image/png
+
+Uri: https://thewebnovas.com/assets/images/white-rect.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\images\white-rect.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/js/alert/sweetalert.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\alert\sweetalert.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/js/all.min.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\all.min.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/js/custom.min.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\custom.min.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/js/socketPackage/online-offline.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\socketPackage\online-offline.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/js/socketPackage/socket.io.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\socketPackage\socket.io.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/js/socketPackage/socket.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\socketPackage\socket.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/js/web-workers/backend/web-worker-backend.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\js\web-workers\backend\web-worker-backend.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/order/css/custom-scroller.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\css\custom-scroller.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/order/css/style-responsive.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\css\style-responsive.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/order/css/style-web.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\css\style-web.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/order/css/style.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\css\style.css
+Content Type: text/css
+
+Uri: https://thewebnovas.com/assets/order/img/noise.webp
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\img\noise.webp
+Content Type: 
+
+Uri: https://thewebnovas.com/assets/order/js/functions.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\js\functions.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/order/js/jquery.mCustomScrollbar.min.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\js\jquery.mCustomScrollbar.min.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/assets/order/js/lib.js
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\assets\order\js\lib.js
+Content Type: text/javascript
+
+Uri: https://thewebnovas.com/contact-us
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\contact-us.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/creative-copywriting
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\creative-copywriting.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/digital-marketing
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\digital-marketing.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/ecommerce
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\ecommerce.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/logo-design
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\logo-design.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/marketing-collateral
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\marketing-collateral.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/mobile-app
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\mobile-app.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/order/privacy-policy
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\order\privacy-policy.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/order/terms-and-conditions
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\order\terms-and-conditions.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/packages
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\packages.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/portfolio
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\portfolio.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/reviews
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\reviews.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/seo
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\seo.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/video-animation
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\video-animation.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/web-design
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\web-design.html
+Content Type: text/html
+
+Uri: https://thewebnovas.com/web-portal
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\web-portal.html
+Content Type: text/html
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/css/all.css
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\css\all.css
+Content Type: text/css
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400.svg
+Content Type: image/svg+xml
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400.ttf
+Content Type: font/ttf
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400.woff
+Content Type: font/woff
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-brands-400.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-brands-400.woff2
+Content Type: font/woff2
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400.svg
+Content Type: image/svg+xml
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400.ttf
+Content Type: font/ttf
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400.woff
+Content Type: font/woff
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-regular-400.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-regular-400.woff2
+Content Type: font/woff2
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.eot
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.eot?
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900-1.eot
+Content Type: application/vnd.ms-fontobject
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.svg
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900.svg
+Content Type: image/svg+xml
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.ttf
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900.ttf
+Content Type: font/ttf
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.woff
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900.woff
+Content Type: font/woff
+
+Uri: https://use.fontawesome.com/releases/v5.6.3/webfonts/fa-solid-900.woff2
+File Name: C:\laragon\www\thewebnovas\thewebnovas.com\releases\v5.6.3\webfonts\fa-solid-900.woff2
+Content Type: font/woff2
+
